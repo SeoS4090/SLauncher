@@ -1,3 +1,16 @@
+<!-- SLauncher release landing -->
+# SLauncher 공개 배포
+
+SLauncher와 Dashbord의 Windows 설치 파일 및 업데이트를 제공하는 저장소입니다.
+
+- [SLauncher v0.1.0 Windows x64 설치 파일](https://github.com/SeoS4090/SLauncher/releases/tag/slauncher%2Fv0.1.0)
+- [Dashbord Windows 설치 파일](https://github.com/SeoS4090/SLauncher/releases/latest)
+- [Dashbord 확장 위젯](extensions/README.md)
+
+SLauncher 설치본은 현재 코드 서명 없이 배포합니다. 앱에서 샘플 라이브러리의 설치·실행·삭제를 확인할 수 있습니다.
+
+---
+
 <div align="center">
 
 # 🧩 Dashbord
@@ -9,8 +22,8 @@
 
 <br>
 
-[![release](https://img.shields.io/github/v/release/SeoS4090/dashbord-releases?style=flat-square&color=6d28d9&label=release)](https://github.com/SeoS4090/dashbord-releases/releases/latest)
-[![downloads](https://img.shields.io/github/downloads/SeoS4090/dashbord-releases/total?style=flat-square&color=059669&label=downloads)](https://github.com/SeoS4090/dashbord-releases/releases)
+[![release](https://img.shields.io/github/v/release/SeoS4090/SLauncher?style=flat-square&color=6d28d9&label=release)](https://github.com/SeoS4090/SLauncher/releases/latest)
+[![downloads](https://img.shields.io/github/downloads/SeoS4090/SLauncher/total?style=flat-square&color=059669&label=downloads)](https://github.com/SeoS4090/SLauncher/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Tauri 2](https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white)
 
@@ -20,7 +33,7 @@
 
 ## 설치와 첫 실행
 
-1. [최신 Windows 릴리스](https://github.com/SeoS4090/dashbord-releases/releases/latest)의 **Assets**에서 x64 설치본을 받으세요. 일반 설치에는 `-setup.exe`를, MSI가 필요한 환경에서는 `.msi`를 선택하세요.
+1. [최신 Windows 릴리스](https://github.com/SeoS4090/SLauncher/releases/latest)의 **Assets**에서 x64 설치본을 받으세요. 일반 설치에는 `-setup.exe`를, MSI가 필요한 환경에서는 `.msi`를 선택하세요.
 2. 설치 후 트레이의 Dashbord 아이콘을 더블클릭해 **설정 › 위젯**을 엽니다.
 3. 위젯을 개별 창으로 띄우거나 **대시보드**에 타일로 모으세요. 자주 쓰는 배치는 프리셋으로 저장할 수 있습니다.
 
@@ -52,7 +65,7 @@ v1.7.8에는 위젯 39종이 있습니다. 아래 링크에서 카테고리별 �
 
 ## 배포
 
-Windows 설치본과 앱 업데이트용 파일은 [공개 릴리스](https://github.com/SeoS4090/dashbord-releases/releases)에서 배포합니다. 버전별 변경 사항은 각 릴리스의 본문에서 확인할 수 있습니다.
+Windows 설치본과 앱 업데이트용 파일은 [공개 릴리스](https://github.com/SeoS4090/SLauncher/releases)에서 배포합니다. 버전별 변경 사항은 각 릴리스의 본문에서 확인할 수 있습니다.
 
 ---
 
@@ -62,4 +75,4 @@ Windows 설치본과 앱 업데이트용 파일은 [공개 릴리스](https://gi
 
 ## 서드파티 위젯 (v1.8.2 이상)
 
-설정 → 위젯 설치에서 `.dashwidget.zip`을 설치하면 위젯 목록에 해당 앱의 이름으로 표시됩니다. SDK 규약4와 공통 서비스 상태/제어/재시작을 지원하며 기존 SDK1~3 패키지도 사용할 수 있습니다. [확장 앱 다운로드](https://github.com/SeoS4090/dashbord-releases/blob/main/extensions/README.md)에서 앱별 최소 본체 버전을 확인하세요. Discord 컨트롤러0.1.1은 본체1.8.2 이상과 별도 Node.js 봇 프로그램이 필요합니다.
+설정 → 위젯 설치에서 `.dashwidget.zip`을 설치하면 위젯 목록에 해당 앱의 이름으로 표시됩니다. SDK 규약4와 공통 서비스 상태/제어/재시작을 지원하며 기존 SDK1~3 패키지도 사용할 수 있습니다. [확장 앱 다운로드](https://github.com/SeoS4090/SLauncher/blob/main/extensions/README.md)에서 앱별 최소 본체 버전을 확인하세요. Discord 컨트롤러0.1.1은 본체1.8.2 이상과 별도 Node.js 봇 프로그램이 필요합니다.
