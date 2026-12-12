@@ -1,12 +1,12 @@
 {
-  "version": "0.2.2",
+  "version": "0.2.3",
   "files": [
     {
-      "url": "https://github.com/SeoS4090/SLauncher/releases/download/slauncher%2Fv0.2.2/SLauncher-Setup-0.2.2.exe",
-      "size": 121763755,
-      "sha512": "uMEE2889xoKa56aQG7YJjvEksgWwqZcj/jIhCyS+NrQq98jVN0vo2Zpc78n08E93AkzGH8ZccCOn4RCvYmfnfQ=="
+      "url": "https://github.com/SeoS4090/SLauncher/releases/download/slauncher%2Fv0.2.3/SLauncher-Setup-0.2.3.exe",
+      "size": 121763651,
+      "sha512": "moSg6JyvuAE5BtyahE3URPbRBTWw/msFNn8bSbtAmMs345xBR18+dJHdQZMqUEQKaRdgsqLBl8vwjcjlwjJuwg=="
     }
   ],
-  "path": "https://github.com/SeoS4090/SLauncher/releases/download/slauncher%2Fv0.2.2/SLauncher-Setup-0.2.2.exe",
-  "sha512": "uMEE2889xoKa56aQG7YJjvEksgWwqZcj/jIhCyS+NrQq98jVN0vo2Zpc78n08E93AkzGH8ZccCOn4RCvYmfnfQ=="
+  "path": "https://github.com/SeoS4090/SLauncher/releases/download/slauncher%2Fv0.2.3/SLauncher-Setup-0.2.3.exe",
+  "sha512": "moSg6JyvuAE5BtyahE3URPbRBTWw/msFNn8bSbtAmMs345xBR18+dJHdQZMqUEQKaRdgsqLBl8vwjcjlwjJuwg=="
 }
