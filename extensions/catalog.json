@@ -6,41 +6,20 @@
       "app": "discord-controller",
       "packageId": "dashbord.discord-controller",
       "name": "Discord 봇",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "sdkVersion": 4,
       "category": "DEV",
-      "minimumDashbordVersion": "1.8.9",
+      "minimumDashbordVersion": "1.9.0",
       "source": {
         "repository": "SeoS4090/dashbord-extensions",
         "branch": "codex/discord-controller",
-        "tag": "discord-controller/v1.3.2",
-        "commit": "571df9d6e8748bbde43a67a71cb631d37e226d82"
+        "tag": "discord-controller/v1.4.0",
+        "commit": "c0f612637495b9b1f3657404efd0bf58b978657b"
       },
-      "asset": "dashbord.discord-controller-1.3.2.dashwidget.zip",
-      "sha256": "9e87fe897d9173d10232be1e1fe962ba4010f611195bdf3c67b7c69012746e78",
-      "downloadUrl": "https://github.com/SeoS4090/dashbord-releases/releases/download/discord-controller%2Fv1.3.2/dashbord.discord-controller-1.3.2.dashwidget.zip",
-      "releaseUrl": "https://github.com/SeoS4090/dashbord-releases/releases/tag/discord-controller%2Fv1.3.2"
-    }
-  ],
-  "deckPlugins": [
-    {
-      "schemaVersion": 1,
-      "app": "monstar-deck",
-      "packageId": "com.dashbord.control",
-      "name": "MONSTAR DECK 연동",
-      "version": "1.6.0",
-      "kind": "deck",
-      "minimumDashbordVersion": "1.8.11",
-      "source": {
-        "repository": "SeoS4090/dashbord-extensions",
-        "branch": "codex/monstar-deck",
-        "tag": "monstar-deck/v1.6.0",
-        "commit": "76555bfb8d9eaec6587df1b9a1729fed4296b93c"
-      },
-      "asset": "com.dashbord.control.sdPlugin",
-      "sha256": "dea78f583734c5a7c00f82876f555fc99f9b55242ed6a4569b2f672a350bc079",
-      "downloadUrl": "https://github.com/SeoS4090/SLauncher/releases/download/monstar-deck%2Fv1.6.0/com.dashbord.control.sdPlugin",
-      "releaseUrl": "https://github.com/SeoS4090/SLauncher/releases/tag/monstar-deck%2Fv1.6.0"
+      "asset": "dashbord.discord-controller-1.4.0.dashwidget.zip",
+      "sha256": "a77785f0def2b29473b8d545f86825f8b41aa46086ed85d99eab6c05b796a074",
+      "downloadUrl": "https://github.com/SeoS4090/SLauncher/releases/download/discord-controller%2Fv1.4.0/dashbord.discord-controller-1.4.0.dashwidget.zip",
+      "releaseUrl": "https://github.com/SeoS4090/SLauncher/releases/tag/discord-controller%2Fv1.4.0"
     }
   ]
 }
