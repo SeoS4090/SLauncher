@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "id": "my-game",
+      "category": "game",
+      "name": "내 게임",
+      "description": "라이브러리에 표시할 게임 소개입니다.",
+      "banner": "banners/my-game.jpg",
+      "package": {
+        "url": "https://github.com/SeoS4090/SLauncher/releases/download/my-game-v1.0.0/MyGame-win64.zip",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "entry": "MyGame.exe"
+      },
+      "releases": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-12",
+          "title": "첫 출시",
+          "notes": ["첫 번째 스테이지를 공개했습니다."]
+        }
+      ]
+    }
+  ]
+}

@@ -67,6 +67,8 @@ v1.7.8에는 위젯 39종이 있습니다. 아래 링크에서 카테고리별 �
 
 Windows 설치본과 앱 업데이트용 파일은 [공개 릴리스](https://github.com/SeoS4090/SLauncher/releases)에서 배포합니다. 버전별 변경 사항은 각 릴리스의 본문에서 확인할 수 있습니다.
 
+SLauncher 게임·프로그램의 ZIP 게시, 공개 카탈로그 등록 및 릴리즈 노트 작성 절차는 [배포 규약](AGENTS.md)에 있습니다.
+
 ---
 
 <div align="center">
