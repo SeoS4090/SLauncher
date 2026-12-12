@@ -3,11 +3,11 @@
 
 SLauncher와 Dashbord의 Windows 설치 파일 및 업데이트를 제공하는 저장소입니다.
 
-- [SLauncher v0.1.0 Windows x64 설치 파일](https://github.com/SeoS4090/SLauncher/releases/tag/slauncher%2Fv0.1.0)
+- [SLauncher v0.2.0 Windows x64 설치 파일](https://github.com/SeoS4090/SLauncher/releases/tag/slauncher%2Fv0.2.0)
 - [Dashbord Windows 설치 파일](https://github.com/SeoS4090/SLauncher/releases/latest)
 - [Dashbord 확장 위젯](extensions/README.md)
 
-SLauncher 설치본은 현재 코드 서명 없이 배포합니다. 앱에서 샘플 라이브러리의 설치·실행·삭제를 확인할 수 있습니다.
+SLauncher 설치본은 현재 코드 서명 없이 배포합니다. 앱에서 Dashbord 본체와 공식 확장 위젯을 확인하고 관리할 수 있습니다.
 
 ---
 
